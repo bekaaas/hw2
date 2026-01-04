@@ -1,0 +1,42 @@
+public class Earth {
+    public static void main(String[] args) {
+        new Africa(30370000);
+        new Antarctica(14200000);
+        new Australia(8600000);
+        new Eurasia(55000000);
+        new NorthAmerica(24709000);
+        new SouthAmerica(17840000);
+    }
+}
+
+
+
+public class Africa {
+    private final int area;
+    public Africa(int area) { this.area = area; }
+}
+
+public class Antarctica {
+    private final int area;
+    public Antarctica(int area) { this.area = area; }
+}
+
+public class Australia {
+    private final int area;
+    public Australia(int area) { this.area = area; }
+}
+
+public class Eurasia {
+    private final int area;
+    public Eurasia(int area) { this.area = area; }
+}
+
+public class NorthAmerica {
+    private final int area;
+    public NorthAmerica(int area) { this.area = area; }
+}
+
+public class SouthAmerica {
+    private final int area;
+    public SouthAmerica(int area) { this.area = area; }
+}
